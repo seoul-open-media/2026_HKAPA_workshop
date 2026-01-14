@@ -272,7 +272,7 @@
 #X obj 1326 177 XbeeArduino;
 #X floatatom 1326 37 5 0 0 1 Ahae_Sequence_Number num_seq_Ahae_timeline - 0;
 #X obj 62 167 loadmess 1;
-#N canvas 867 224 724 497 JS_Secne 0;
+#N canvas 867 224 724 497 JS_Secne 1;
 #N canvas 768 370 479 386 SongOfBirds 0;
 #X obj 77 278 dac~;
 #X msg 75 140 start;
@@ -1388,7 +1388,7 @@
 #X connect 320 0 15 0;
 #X connect 320 0 5 0;
 #X restore 1520 103 pd JS_Secne1;
-#N canvas 707 315 1075 379 Scene_HKAPA 0;
+#N canvas 66 32 1854 975 Scene_HKAPA 0;
 #X text 350 61 in case of sequential play set time 0 and connect right outlet to the next player's inlet;
 #X text 351 24 repetition = 0 continue the loop until other player plays;
 #X text 354 38 Set time 0 for the sequential play;
@@ -1441,12 +1441,14 @@
 #X coords 0 -1 1 1 300 100 2 100 300;
 #X restore 32 23 pd scene_transport;
 #X obj 347 102 bng 15 250 50 0 empty empty empty 17 7 0 10 #fcfcfc #000000 #000000;
-#X obj 349 133 seq_player 0 0 11 2;
-#X obj 666 132 seq_player 0 0 12 2;
+#X obj 184 209 seq_player 0 0 11 2;
+#X obj 501 208 seq_player 0 0 12 2;
 #X obj 25 1 inlet;
+#X obj 180 291 seq_player 0 0 13 4;
 #X connect 3 0 4 0;
 #X connect 4 0 5 0;
 #X connect 5 1 6 0;
+#X connect 6 1 8 0;
 #X connect 7 0 3 0;
 #X restore 1328 202 pd Scene_HKAPA;
 #X connect 47 0 25 0;

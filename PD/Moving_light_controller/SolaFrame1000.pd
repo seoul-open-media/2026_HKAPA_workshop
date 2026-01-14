@@ -1,5 +1,5 @@
-#N canvas 1123 251 372 370 12;
-#N canvas 494 213 1658 811 Mixer_New 1;
+#N canvas 613 29 372 370 12;
+#N canvas 75 38 1658 811 Mixer_New 0;
 #X obj 106 176 r c1_s5_1;
 #X obj 182 177 r c1_s5_2;
 #X obj 308 180 r c1_s5_3;
@@ -278,7 +278,7 @@
 #X connect 1 3 7 0;
 #X connect 4 0 3 0;
 #X restore 14 33 pd Global_Transport;
-#N canvas 613 313 831 505 light_control_messages 0;
+#N canvas 182 69 831 505 light_control_messages 0;
 #X obj 44 205 s remote-PRST-change-1;
 #X floatatom 44 180 5 0 0 0 - - - 0;
 #X text 4 2 LIGHT;
@@ -296,7 +296,7 @@
 #X connect 7 0 4 0;
 #X connect 8 0 5 0;
 #X restore 16 241 pd light_control_messages;
-#N canvas 235 254 872 609 DMX_data_serial 1;
+#N canvas 351 18 872 609 DMX_data_serial 0;
 #X obj 39 306 list prepend 255;
 #X obj 39 331 list append 254;
 #X obj 22 292 bng 8 250 50 0 empty empty empty 17 7 0 10 #fcfcfc #000000 #000000;
@@ -304,7 +304,7 @@
 #X text 7 11 control bus;
 #X text 30 33 1;
 #X obj 39 432 prepend set;
-#X msg 47 450 255 52 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 254;
+#X msg 47 450 255 1 48 132 144 142 255 0 255 48 70 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 144 0 118 168 255 0 255 224 0 0 0 0 252 0 254;
 #X obj 22 268 r RGBW-OUT-1;
 #X obj 54 357 print;
 #X obj 79 42 RGBW 52 4 1 1;
@@ -321,8 +321,8 @@
 #X text 43 496 255 \, DMX_address \, n_channel \, control_1 \, control_2 \, control_3 \, control_4 \, .......... 254, f 80;
 #X text 491 461 39bytes in total;
 #X obj 379 197 metro 50;
-#X obj 81 124 SolarFrame_1000 73 48 5 1;
 #X obj 118 267 r SF1000-OUT-1;
+#X obj 81 124 SolarFrame_1000 1 48 5 1;
 #X connect 0 0 1 0;
 #X connect 1 0 6 0;
 #X connect 1 0 14 0;
@@ -334,10 +334,10 @@
 #X connect 18 0 15 0;
 #X connect 20 0 18 0;
 #X connect 23 0 19 0;
-#X connect 25 0 0 0;
-#X connect 25 0 13 0;
+#X connect 24 0 0 0;
+#X connect 24 0 13 0;
 #X restore 15 217 pd DMX_data_serial;
-#N canvas 1038 98 355 203 COMPORTS 0;
+#N canvas 66 32 1854 975 COMPORTS 0;
 #X msg 170 35 devices;
 #X msg 174 88 close;
 #X obj 41 114 r light_dmx;
